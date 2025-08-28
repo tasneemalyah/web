@@ -1,0 +1,12 @@
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\bin\Debug\WindowsFormsApp12.exe.config
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\bin\Debug\WindowsFormsApp12.exe
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\bin\Debug\WindowsFormsApp12.pdb
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\project_vp.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.Form1.resources
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.Form2.resources
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.Properties.Resources.resources
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.UserControl1.resources
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\project_vp.csproj.GenerateResource.cache
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\project_vp.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.exe
+C:\Users\user\Downloads\WindowsFormsApp12\WindowsFormsApp12\WindowsFormsApp12\obj\Debug\WindowsFormsApp12.pdb

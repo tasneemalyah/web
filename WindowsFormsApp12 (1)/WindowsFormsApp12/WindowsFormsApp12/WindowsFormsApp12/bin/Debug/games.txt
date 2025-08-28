@@ -1,0 +1,7 @@
+
+System.Windows.Forms.TextBox, Text: Ronahi
+System.Windows.Forms.DateTimePicker, Value: 8/4/2002 5:24:47 PM
+System.Windows.Forms.RadioButton, Checked: True
+System.Windows.Forms.RadioButton, Checked: False
+System.Windows.Forms.TextBox, Text: ronahi44@gmail.com
+gta-2 Hours
